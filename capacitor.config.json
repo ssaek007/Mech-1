@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.micromech",
+  "appName": "Micro Mech",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
