@@ -1,1 +1,17 @@
-
+{
+  "name": "Micro Mech",
+  "short_name": "Micro Mech",
+  "description": "메카를 조종해 사이버펑크 도시의 적들을 격파하는 트윈스틱 슈팅 게임",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#14171B",
+  "theme_color": "#14171B",
+  "lang": "ko",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
